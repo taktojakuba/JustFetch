@@ -17,5 +17,4 @@ void colors(){
     for(int i=0;i<8;i++){
         std::cout << colors[i] << block << block;
     }
-    std::cout << reset;
 }
