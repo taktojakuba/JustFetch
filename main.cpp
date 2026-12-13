@@ -11,6 +11,7 @@
 #include "modules/term.h"
 #include "modules/uptime.h"
 #include "modules/wm.h"
+#include "modules/colors.h"
 
 using namespace std;
 
@@ -22,6 +23,7 @@ void print_info() {
     cout << "Term: " << get_term() << endl;
     cout << "WM: " << get_wm() << endl;
     cout << "Uptime: " << get_uptime() << endl;
+    colors();
 }
 
 void print_ascii(const string& path) {
